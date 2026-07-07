@@ -2,6 +2,7 @@
 venv/
 env/
 .env
+.venv/
 
 # Python
 __pycache__/
@@ -12,7 +13,6 @@ __pycache__/
 
 # Allure
 allure-results/
-allure-report/
 
 # IDE
 .vscode/
